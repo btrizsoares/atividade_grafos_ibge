@@ -1,0 +1,3 @@
+Grafo: 167 vertices, 318 arestas (limite de 20 km)
+A busca a partir de Pau dos Ferros alcancou 40 municipios.
+NAO existe rota de Pau dos Ferros ate Natal com saltos de ate 20 km.

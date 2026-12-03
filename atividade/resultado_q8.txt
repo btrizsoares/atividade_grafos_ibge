@@ -1,0 +1,26 @@
+Rota inicial (vizinho mais proximo): 1142.58 km
+Rota final (apos 2-opt):             1021.13 km
+
+Ordem de visitacao e distancia de cada trecho:
+ 1. Acari -> Alexandria: 148.77 km
+ 2. Alexandria -> Água Nova: 40.48 km
+ 3. Água Nova -> Antônio Martins: 43.66 km
+ 4. Antônio Martins -> Almino Afonso: 19.93 km
+ 5. Almino Afonso -> Apodi: 60.13 km
+ 6. Apodi -> Baraúna: 66.29 km
+ 7. Baraúna -> Areia Branca: 69.37 km
+ 8. Areia Branca -> Assú: 63.45 km
+ 9. Assú -> Alto do Rodrigues: 44.81 km
+10. Alto do Rodrigues -> Afonso Bezerra: 16.26 km
+11. Afonso Bezerra -> Angicos: 22.97 km
+12. Angicos -> Bento Fernandes: 80.82 km
+13. Bento Fernandes -> Arez: 86.89 km
+14. Arez -> Baía Formosa: 30.33 km
+15. Baía Formosa -> Brejinho: 43.86 km
+16. Brejinho -> Bom Jesus: 32.61 km
+17. Bom Jesus -> Barcelona: 37.61 km
+18. Barcelona -> Bodó: 56.22 km
+19. Bodó -> Acari: 56.67 km
+
+Distancia total da rota: 1021.13 km
+Mapa salvo em atividade/mapa_q8.svg

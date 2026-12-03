@@ -1,0 +1,10 @@
+Municipios do RN a ate 100 km de Pau dos Ferros e de Mossoró:
+  1. Apodi                        codigo 2401008 | Pau dos Ferros:  61.85 km | Mossoro:  75.67 km
+  2. Campo Grande                 codigo 2401305 | Pau dos Ferros:  96.03 km | Mossoro:  79.22 km
+  3. Caraúbas                    codigo 2402303 | Pau dos Ferros:  72.90 km | Mossoro:  70.67 km
+  4. Felipe Guerra                codigo 2403707 | Pau dos Ferros:  83.70 km | Mossoro:  52.18 km
+  5. Itaú                        codigo 2404903 | Pau dos Ferros:  41.73 km | Mossoro:  94.38 km
+  6. Janduís                     codigo 2405207 | Pau dos Ferros:  76.38 km | Mossoro:  91.14 km
+  7. Olho d'Água do Borges       codigo 2408409 | Pau dos Ferros:  51.31 km | Mossoro:  97.06 km
+  8. Severiano Melo               codigo 2413607 | Pau dos Ferros:  41.94 km | Mossoro:  95.15 km
+Total: 8 municipios
